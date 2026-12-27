@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>IoT DApp — ZKsync Era Testnet</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 30px auto; padding: 0 20px; background: #f7f9fc; }
+    h1 { color: #1a1a2e; }
+    .card { background: white; border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin: 16px 0; }
+    input, button { padding: 8px; margin: 4px; }
+    button { background: #4b6cb7; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    button:hover { background: #3a55a0; }
+    #status { margin: 10px 0; font-weight: bold; }
+    pre { background: #f4f4f4; padding: 10px; border-radius: 4px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h1>🌐 IoT Data Management — DApp</h1>
+  <p>Réseau : <strong>ZKsync Era Testnet (Chain ID 312)</strong></p>
+
+  <div id="status">Non connecté</div>
+  <button onclick="connectWallet()">Connecter MetaMask</button>
+
+  <div class="card">
+    <h2>📥 Enregistrer une mesure IoT</h2>
+    <input id="deviceId" placeholder="Device ID (ex. ESP32_001)" value="ESP32_001" />
+    <input id="sensorType" placeholder="Sensor Type (ex. Temperature)" value="Temperature" />
+    <input id="value" type="number" placeholder="Value (ex. 28)" value="28" />
+    <button onclick="storeData()">Enregistrer sur la Blockchain</button>
+  </div>
+
+  <div class="card">
+    <h2>🔍 Consulter une mesure</h2>
+    <input id="index" type="number" placeholder="Index (ex. 0)" value="0" />
+    <button onclick="getData()">Consulter</button>
+    <button onclick="getDataCount()">Nombre total</button>
+    <pre id="result"></pre>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

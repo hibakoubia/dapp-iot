@@ -1,0 +1,12 @@
+{
+  "name": "iot-dapp",
+  "version": "1.0.0",
+  "description": "DApp pour la gestion des données IoT sur ZKsync Era Testnet",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
